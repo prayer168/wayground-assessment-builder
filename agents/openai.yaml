@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wayground 素養命題與驗證"
+  short_description: "十三題型命題與匯入、原網址換圖及重設標籤、受限制發布與七型部分給分驗證"
+  default_prompt: "請用 $wayground-assessment-builder 依教材製作素養試題，審核後匯出 Excel 與互動題清單。"
