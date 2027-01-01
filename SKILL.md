@@ -1,5 +1,6 @@
 ---
 name: wayground-assessment-builder
+version: workshop-2026.12.26
 description: 為 Wayground（原 Quizizz）設計、審核、匯出或匯入素養試題，建立原生互動題型，或在原網址修改既有測驗、替換圖片、重設標籤、維持受限制發布。支援教師端驗收與學生端單人計分驗證。適用繁體中文教材、題庫 JSON、Excel、圖片與 Playwright 建題。支援十三種題型、三標籤與四標籤圖片題與七種題型的部分給分驗證，題數可變。指定固定十三題自然科藍圖時保留該專案規格，本技能負責平台轉換及驗證。
 ---
 
